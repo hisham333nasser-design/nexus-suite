@@ -18,6 +18,8 @@ runnable demo of the core engines, populated by a seeded generator with
 
 ![Nexus dashboard](docs/dashboard.png)
 
+**Live demo:** <https://hisham333nasser-design.github.io/nexus-suite/>
+
 ## What it does
 
 | Engine | Output |

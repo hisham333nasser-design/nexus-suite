@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Nexus Suite - Finance Dashboard</title><style>
+:root{--bg:#0b1120;--panel:#111a2e;--line:#1e2a44;--ink:#e6edf7;--muted:#8fa3c1;
+--accent:#4cc9f0;--good:#37d67a;--warn:#f7b731;--bad:#ff5c7a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font:14px/1.5 "Segoe UI",system-ui,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:32px 24px}
+header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:24px}
+h1{margin:0;font-size:26px;letter-spacing:.3px}h1 span{color:var(--accent)}
+.sub{color:var(--muted);margin-top:4px}.tag{font:11px/1 ui-monospace,monospace;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 10px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:26px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.kpi .label{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.8px}
+.kpi .value{font-size:24px;font-weight:700;margin-top:6px}
+.kpi .hint{color:var(--muted);font-size:11px;margin-top:2px}
+section{margin:26px 0}section h2{font-size:15px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);font-size:13px}
+th{color:var(--muted);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.7px}
+tr:last-child td{border-bottom:0}td.num{text-align:right;font-family:ui-monospace,Consolas,monospace}
+.bar{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--accent),#7b61ff);min-width:2px}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600}
+.good{background:rgba(55,214,122,.14);color:var(--good)}.warn{background:rgba(247,183,49,.14);color:var(--warn)}
+.bad{background:rgba(255,92,122,.14);color:var(--bad)}.info{background:rgba(76,201,240,.14);color:var(--accent)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+footer{color:var(--muted);font-size:11px;border-top:1px solid var(--line);margin-top:34px;padding-top:14px}
+@media(max-width:800px){.kpis{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
+</style></head>
+<body><div class="wrap">
+<header><div><h1>Nexus <span>Suite</span></h1>
+<div class="sub">Internal finance operations - public demo with synthetic data</div></div>
+<span class="tag">generated from SQLite &middot; no external assets</span></header>
+
+<div class="kpis">
+  <div class="kpi"><div class="label">Cash paid</div><div class="value">2,716,705,698.29</div><div class="hint">EGP &middot; 7,285 payments</div></div>
+  <div class="kpi"><div class="label">Avg / week</div><div class="value">54,334,113.97</div><div class="hint">50 ISO weeks</div></div>
+  <div class="kpi"><div class="label">ETA matched</div><div class="value">10,267</div><div class="hint">of 11,557 portal documents</div></div>
+  <div class="kpi"><div class="label">Landed margin</div><div class="value">59,619,168.51</div><div class="hint">640 lines below cost</div></div>
+</div>
+
+<section><h2>Weekly cash outflow (last 14 weeks)</h2>
+<table><thead><tr><th>Week</th><th>Amount</th><th></th><th>Projects</th><th>POs</th></tr></thead>
+<tbody><tr><td>2026-W37</td><td class='num'>60,628,918.57</td><td><div class="bar" style="width:79%"></div></td><td class='num'>39</td><td class='num'>170</td></tr><tr><td>2026-W38</td><td class='num'>67,237,895.52</td><td><div class="bar" style="width:88%"></div></td><td class='num'>37</td><td class='num'>160</td></tr><tr><td>2026-W39</td><td class='num'>55,690,546.33</td><td><div class="bar" style="width:73%"></div></td><td class='num'>40</td><td class='num'>147</td></tr><tr><td>2026-W40</td><td class='num'>55,933,969.52</td><td><div class="bar" style="width:73%"></div></td><td class='num'>39</td><td class='num'>149</td></tr><tr><td>2026-W41</td><td class='num'>71,782,064.00</td><td><div class="bar" style="width:93%"></div></td><td class='num'>40</td><td class='num'>175</td></tr><tr><td>2026-W42</td><td class='num'>53,333,538.58</td><td><div class="bar" style="width:69%"></div></td><td class='num'>38</td><td class='num'>149</td></tr><tr><td>2026-W43</td><td class='num'>64,971,288.83</td><td><div class="bar" style="width:85%"></div></td><td class='num'>40</td><td class='num'>163</td></tr><tr><td>2026-W44</td><td class='num'>60,553,481.37</td><td><div class="bar" style="width:79%"></div></td><td class='num'>40</td><td class='num'>147</td></tr><tr><td>2026-W45</td><td class='num'>53,444,090.37</td><td><div class="bar" style="width:70%"></div></td><td class='num'>39</td><td class='num'>146</td></tr><tr><td>2026-W46</td><td class='num'>42,085,389.60</td><td><div class="bar" style="width:55%"></div></td><td class='num'>38</td><td class='num'>107</td></tr><tr><td>2026-W47</td><td class='num'>29,526,400.02</td><td><div class="bar" style="width:38%"></div></td><td class='num'>37</td><td class='num'>85</td></tr><tr><td>2026-W48</td><td class='num'>21,922,611.52</td><td><div class="bar" style="width:29%"></div></td><td class='num'>29</td><td class='num'>59</td></tr><tr><td>2026-W49</td><td class='num'>10,530,809.35</td><td><div class="bar" style="width:14%"></div></td><td class='num'>20</td><td class='num'>32</td></tr><tr><td>2026-W50</td><td class='num'>3,920,069.34</td><td><div class="bar" style="width:5%"></div></td><td class='num'>11</td><td class='num'>11</td></tr></tbody></table></section>
+
+<div class="two">
+<section><h2>Top projects</h2>
+<table><thead><tr><th>Project</th><th>Paid</th><th></th></tr></thead><tbody><tr><td>PRJ-021</td><td class='num'>86,150,437.07</td><td><div class="bar" style="width:100%"></div></td></tr><tr><td>PRJ-015</td><td class='num'>83,760,114.72</td><td><div class="bar" style="width:97%"></div></td></tr><tr><td>PRJ-017</td><td class='num'>82,989,025.44</td><td><div class="bar" style="width:96%"></div></td></tr><tr><td>PRJ-022</td><td class='num'>81,200,422.45</td><td><div class="bar" style="width:94%"></div></td></tr><tr><td>PRJ-002</td><td class='num'>80,671,159.59</td><td><div class="bar" style="width:94%"></div></td></tr><tr><td>PRJ-006</td><td class='num'>79,975,095.85</td><td><div class="bar" style="width:93%"></div></td></tr><tr><td>PRJ-030</td><td class='num'>79,912,446.06</td><td><div class="bar" style="width:93%"></div></td></tr><tr><td>PRJ-037</td><td class='num'>79,142,928.97</td><td><div class="bar" style="width:92%"></div></td></tr></tbody></table></section>
+<section><h2>Cost centres</h2>
+<table><thead><tr><th>Cost centre</th><th>Paid</th></tr></thead><tbody><tr><td>CC-01</td><td class='num'>497,087,805.89</td></tr><tr><td>CC-04</td><td class='num'>466,013,984.07</td></tr><tr><td>CC-02</td><td class='num'>462,569,317.87</td></tr><tr><td>CC-06</td><td class='num'>437,645,431.64</td></tr><tr><td>CC-05</td><td class='num'>429,119,994.25</td></tr><tr><td>CC-03</td><td class='num'>424,269,164.57</td></tr></tbody></table></section>
+</div>
+
+<div class="two">
+<section><h2>Clients</h2>
+<table><thead><tr><th>Client</th><th>Paid</th></tr></thead><tbody><tr><td>Theta Commerce</td><td class='num'>376,223,275.46</td></tr><tr><td>Eta Hospitality</td><td class='num'>372,555,799.86</td></tr><tr><td>Beta Contracting</td><td class='num'>358,991,460.79</td></tr><tr><td>Zeta Energy</td><td class='num'>353,907,949.08</td></tr><tr><td>Gamma Foods</td><td class='num'>328,986,901.99</td></tr><tr><td>Alpha Industrial Group</td><td class='num'>319,838,367.80</td></tr></tbody></table></section>
+<section><h2>AP x ETA verdicts</h2>
+<table><thead><tr><th>Verdict</th><th>Documents</th></tr></thead><tbody><tr><td><span class='pill good'>MATCHED</span></td><td class='num'>10267</td></tr><tr><td><span class='pill warn'>AMOUNT_MISMATCH</span></td><td class='num'>307</td></tr><tr><td><span class='pill warn'>REFERENCE_MISMATCH</span></td><td class='num'>217</td></tr><tr><td><span class='pill bad'>DUPLICATE</span></td><td class='num'>230</td></tr><tr><td><span class='pill bad'>MISSING_IN_ODOO</span></td><td class='num'>536</td></tr><tr><td><span class='pill info'>ODOO_ONLY</span></td><td class='num'>979</td></tr></tbody></table></section>
+</div>
+
+<footer>All figures are fabricated by the seeded generator in <code>nexus/synth.py</code>.
+No real company, vendor, invoice or amount is represented.</footer>
+</div></body></html>
