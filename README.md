@@ -10,6 +10,7 @@ runnable demo of the core engines, populated by a seeded generator with
 
 <p align="left">
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white">
+  <img alt="CI" src="https://github.com/hisham333nasser-design/nexus-suite/actions/workflows/ci.yml/badge.svg">
   <img alt="tests" src="https://img.shields.io/badge/tests-45%20passing-37d67a">
   <img alt="dependencies" src="https://img.shields.io/badge/dependencies-none-4cc9f0">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-8fa3c1">
@@ -33,7 +34,7 @@ No installation, no dependencies beyond the Python standard library
 (Python 3.10+).
 
 ```powershell
-git clone <repo-url>
+git clone https://github.com/hisham333nasser-design/nexus-suite.git
 cd nexus-suite
 
 python -m nexus demo        # generate a workspace, run every report, write out/
